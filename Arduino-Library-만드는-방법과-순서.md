@@ -24,3 +24,4 @@
     #include "Arduino.h"
     var abc::functtions(){ ... }
 ***
+5. myLibaray 폴더 아래 바로 abc.h와 abc.cpp 파일을 두어야 한다. 
